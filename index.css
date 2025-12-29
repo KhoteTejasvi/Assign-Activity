@@ -1,0 +1,61 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page Layout */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Heading */
+h2 {
+  color: #ffffff;
+  font-size: 36px;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* Links as Buttons */
+a {
+  text-decoration: none;
+  width: 200px;
+  text-align: center;
+  padding: 14px 0;
+  margin: 10px 0;
+  background: #ffffff;
+  color: #667eea;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Hover Effect */
+a:hover {
+  background: #667eea;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Small Screen Support */
+@media (max-width: 480px) {
+  h2 {
+    font-size: 28px;
+  }
+
+  a {
+    width: 180px;
+    font-size: 15px;
+  }
+}
